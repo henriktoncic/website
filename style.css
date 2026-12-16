@@ -5,5 +5,4 @@
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 1.125rem/1.6 "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif; }
 main { min-height: 100vh; max-width: 64rem; margin: 0 auto; padding: 2rem; display: flex; flex-direction: column; justify-content: center; }
-h1 { margin: 0 0 1.5rem; font-size: clamp(2.75rem, 10vw, 6.5rem); line-height: 1; letter-spacing: -0.035em; font-weight: 600; }
-p { margin: 0; max-width: 36rem; color: var(--muted); border-top: 3px solid var(--accent); padding-top: 1.25rem; }
+h1 { margin: 0; font-size: clamp(2.75rem, 10vw, 6.5rem); line-height: 1; letter-spacing: -0.035em; font-weight: 600; }
